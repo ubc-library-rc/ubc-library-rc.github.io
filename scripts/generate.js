@@ -6,6 +6,7 @@ const ORG = "ubc-library-rc"; // replace if needed
 const TOKEN = process.env.GITHUB_TOKEN;
 
 const TOPIC_LABELS = {
+  "citation": "Citation Management",
   data: "Data analysis and visualization",
   "digital-scholarship": "Digital scholarship",
   geospatial: "Geographic information systems (GIS) and mapping",
